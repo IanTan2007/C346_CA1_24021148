@@ -29,8 +29,8 @@ A mobile application that allows students to manage their modules across six sem
 <img src="screenshots/Summary.png" width="250">
 
 
-## Demo Video
-
+## GPA Calculator Demo Video
+https://drive.google.com/file/d/13hi8n6kFLdrwrEq_dGLfXKuQKFT_0hPg/view?usp=sharing
 
 ## Developer
 Ian Tan Zhao Sheng
